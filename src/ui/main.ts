@@ -163,6 +163,5 @@ list.addEventListener("click", (event) => {
     showMessage(err instanceof Error ? err.message : "เกิดข้อผิดพลาด");
   }
 });
-
 render(items);
 showMessage(`ยืมในชื่อ ${USER_ID}`, "info");
